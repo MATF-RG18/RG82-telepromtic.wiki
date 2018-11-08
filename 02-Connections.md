@@ -4,4 +4,4 @@
 3) map_store_connections function added - function that stores remaining field data in the map matrix
 4) initialize() renamed to glut_initialize() and new initialize() function added (minor update)
 
-Updating create_map function still remains to be done.
+Updating create_map function() still remains to be done.
