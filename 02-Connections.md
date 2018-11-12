@@ -1,4 +1,4 @@
-### In the 'connections' commit, the following was changed: ### 
+### Changes: ### 
 
 * map matrix structure - x, y are renamed and z is removed since it is unnecessary (it is already stored in height)
 * ****map_connections.txt**** file added, which stores connections between teleports, keys/doors and switches/elevators
