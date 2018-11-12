@@ -5,3 +5,5 @@
 4) initialize() renamed to glut_initialize() and new initialize() function added (minor update)
 
 Updating create_map function() still remains to be done.
+
+![connections commit](https://github.com/MATF-RG18/RG82-telepromtic/blob/master/screenshots/03.png?raw=true)
