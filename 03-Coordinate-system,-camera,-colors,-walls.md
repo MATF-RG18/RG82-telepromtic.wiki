@@ -1,5 +1,6 @@
-**11.12.2018.**
-**Changes:**
+11.12.2018.
+
+**### Changes:**
 
 * Coordinate system moved that (0, 0, 0) is at the place of matrix (10, 0), where y = 0
   is in line with height = 0; this is intuitive with the view of map.txt file (map matrix)
@@ -14,6 +15,8 @@
   emission, shininess will be updated upon creating teleports); it is commented since teleports
   are not yet put int create_map() function
 
-TODO: Create keys, elevators, switches and teleports according to map position
+
+***
+_TODO: Create keys, elevators, switches and teleports according to map position_
 
 ![walls change](https://github.com/MATF-RG18/RG82-telepromtic/blob/master/screenshots/05.png?raw=true)
