@@ -1,6 +1,6 @@
 11.12.2018.
 
-**### Changes:**
+### **Changes:**
 
 * Coordinate system moved that (0, 0, 0) is at the place of matrix (10, 0), where y = 0
   is in line with height = 0; this is intuitive with the view of map.txt file (map matrix)
@@ -17,6 +17,7 @@
 
 
 ***
-_TODO: Create keys, elevators, switches and teleports according to map position_
+
+TODO: Create keys, elevators, switches and teleports according to map position_
 
 ![walls change](https://github.com/MATF-RG18/RG82-telepromtic/blob/master/screenshots/05.png?raw=true)
