@@ -18,6 +18,6 @@
 
 ***
 
-TODO: Create keys, elevators, switches and teleports according to map position_
+_TODO:_ _Create keys, elevators, switches and teleports according to map position_
 
 ![walls change](https://github.com/MATF-RG18/RG82-telepromtic/blob/master/screenshots/05.png?raw=true)
