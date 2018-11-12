@@ -2,7 +2,7 @@
 
 ### **Changes:**
 
-* Coordinate system moved that (0, 0, 0) is at the place of matrix (10, 0), where y = 0
+* Map moved that (0, 0, 0) is at the place of matrix (10, 0), where y = 0
   is in line with height = 0; this is intuitive with the view of map.txt file (map matrix)
 * Camera moved to the (0, 8*CUBE_SIZE, 0) position where it has a good view on the map
 * Height of the walls fixed (as scaling was not defined properly in create_map() function)
