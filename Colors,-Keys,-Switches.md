@@ -1,6 +1,6 @@
 _29.11.2018._
 
-## Changes: ## 
+### Changes: ### 
 
 * Color bug fixed (set_coeffs function)
 * Keys created (initially as yellow spheres)
@@ -8,4 +8,6 @@ _29.11.2018._
 
 
 ***
-_TODO:_ Create teleports
+_TODO:_ _Create teleports_
+
+![06.png](https://github.com/MATF-RG18/RG82-telepromtic/blob/master/screenshots/06.png?raw=true)
