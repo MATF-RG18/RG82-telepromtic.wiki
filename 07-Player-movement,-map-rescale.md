@@ -9,12 +9,13 @@ _29.12.2018_
 * animations updated
 
 _TODO:_
-_* fix camera rotation (wrap cursor to center)_
-_* add teleportation effect_
-_* add collision_
-_* add player death_
+* _fix camera rotation (wrap cursor to center_)
+* _add teleportation effect_
+* _add collision_
+* _add player death_
 
 
 ***
 
 ## Program current state:
+<a href = "https://giphy.com/gifs/project-teleport-telepromtic-3ouRlqOW2KuhuJTZnz"></a>
