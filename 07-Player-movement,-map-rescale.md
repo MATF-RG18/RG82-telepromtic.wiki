@@ -18,4 +18,4 @@ _TODO:_
 ***
 
 ## Program current state:
-<a href = "https://giphy.com/gifs/project-teleport-telepromtic-3ouRlqOW2KuhuJTZnz"></a>
+https://giphy.com/gifs/project-teleport-telepromtic-3ouRlqOW2KuhuJTZnz
