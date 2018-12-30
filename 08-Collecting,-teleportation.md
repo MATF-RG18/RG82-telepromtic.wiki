@@ -15,11 +15,11 @@ Collision implementation
 
 ### **Program current state:**
 Collecting: 
-        RG82-telepromtic/gifs/collecting.gif
+    https://github.com/MATF-RG18/RG82-telepromtic/blob/master/gifs/collecting.gif
       
-Death: 
-        RG82-telepromtic/gifs/death.gif
+Death:
+    https://github.com/MATF-RG18/RG82-telepromtic/blob/master/gifs/death.gif
       
-Teleportation: 
-        RG82-telepromtic/gifs/teleportation.gif
+Teleportation:
+    https://github.com/MATF-RG18/RG82-telepromtic/blob/master/gifs/teleportation.gif
       
